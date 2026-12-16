@@ -1,4 +1,9 @@
-"""Emit an original inspired-by perfume recipe as entry.txt."""
+"""Emit an original inspired-by perfume recipe as entry.txt.
+
+The 717-character recipe builds a 50 g batch from the public notes only:
+a citrus-mint top, a grapefruit-ginger heart and a woody-incense base,
+weighed in grams a home perfumer can measure on a 0.01 g scale.
+"""
 
 import os
 
